@@ -1,36 +1,26 @@
-## Hi, I'm Nick 👋
+# Hey, I'm Nick
 
-I'm a Computer Engineering student at the **University of Maryland** who likes building things where software meets hardware: control systems, embedded devices, and machine learning that runs on real hardware. I'm currently looking for new-grad software and embedded engineering roles.
+I'm finishing up my Computer Engineering degree at the University of Maryland. I enjoy software development, but I've also spent a lot of time working with embedded systems, hardware, and cybersecurity.
 
-**Languages & tools:** Python · ARM assembly · PyTorch · NumPy · OpenCV · Flask · Raspberry Pi · Linux · Git
+Most of my projects come from things I've wanted to build, coursework, or problems I've run into along the way.
 
----
+I'm graduating in December 2026 and looking for software engineering opportunities.
 
-### 🔬 Research
+## Projects
 
-**Bayesian Fourier Neural Operators for uncertainty quantification**
-*Summer Undergraduate Research Experience, Ralph O'Connor Sustainable Energy Institute (ROSEI), Johns Hopkins University. Shields Uncertainty Research Group.*
+| Project | Description |
+|---|---|
+| [**balance-pid-system**](https://github.com/nlbetters/balance-pid-system) | A ball-balancing platform that uses a camera to track the ball and a PID controller to adjust four servos. Built with Python, OpenCV, and a Raspberry Pi. |
+| [**mnist-neural-net**](https://github.com/nlbetters/mnist-neural-net) | A neural network I built from scratch using NumPy to better understand how they work. Achieved 97.4% accuracy on MNIST. |
+| [**morse-code**](https://github.com/nlbetters/morse-code) | A Morse code encoder and decoder built in Python. |
+| [**virustotal-ip-scan**](https://github.com/nlbetters/virustotal-ip-scan) | A Python script that checks lists of IP addresses against VirusTotal and exports the results to a CSV. |
 
-I studied how Bayesian Fourier Neural Operators can attach uncertainty estimates to neural network predictions, for energy forecasting and grid modeling. I ran experiments comparing deterministic and Bayesian models and tuned hyperparameters in PyTorch.
+## Research
 
-- Wrote [`BayesianConv3d`](https://github.com/SURGroup/UQpy/blob/main/src/UQpy/scientific_machine_learning/layers/BayesianConv3d.py), a Bayesian 3D convolution layer that's now part of the open-source [UQpy](https://github.com/SURGroup/UQpy) library
-- [Research poster (PDF)](research/bfno-poster.pdf)
-- Mentored by Connor Krill, with Prof. Michael Shields
+I spent a summer doing machine learning research at Johns Hopkins, working with Bayesian neural networks and uncertainty quantification.
 
----
+I also contributed a [Bayesian 3D convolution layer](https://github.com/SURGroup/UQpy/blob/main/src/UQpy/scientific_machine_learning/layers/BayesianConv3d.py) to the open-source UQpy library.
 
-### 🛠️ Projects
+## Contact
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**balance-pid-system**](https://github.com/nlbetters/balance-pid-system) | Ball-balancing robot. A camera tracks the ball, a PID controller and inverse kinematics drive four servos to keep it centered. | Python, OpenCV, Raspberry Pi, PCA9685 |
-| [**mnist-neural-net**](https://github.com/nlbetters/mnist-neural-net) | A 3-layer neural network written from scratch with NumPy (no ML frameworks), trained on handwritten digits. Hits 97.4% test accuracy. | Python, NumPy |
-| [**morse-code**](https://github.com/nlbetters/morse-code) | Interactive Morse encoder/decoder following ITU timing. Audio playback and live mic decoding are next. | Python |
-| [**virustotal-ip-scan**](https://github.com/nlbetters/virustotal-ip-scan) | Bulk-checks IP addresses against the VirusTotal API and exports a CSV report. | Python, REST API |
-
-
----
-
-### 📫 Contact
-
-[LinkedIn](https://www.linkedin.com/in/nicholas-betters-96b756231) · [nbet@umd.edu](mailto:nbet@umd.edu)
+[LinkedIn](https://www.linkedin.com/in/nicholas-betters-96b756231)
